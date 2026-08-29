@@ -1,5 +1,7 @@
 DROP DATABASE IF EXISTS CollegeDB;
+
 CREATE DATABASE CollegeDB;
+
 USE CollegeDB;
 
 CREATE TABLE Student (
@@ -8,12 +10,15 @@ CREATE TABLE Student (
     Gender VARCHAR(10),
     DepartmentID INT
 );
+
 DESC Student;
-insert Student values(101,"arun","male",10001);
-insert Student values(102,"karthick","male",10003);
-insert Student values(103,"anu","female",10005);
-insert Student values(105,"arunya","female",10002);
-desc Student;
-select*from Student;
 
+INSERT INTO Student VALUES
+(101, 'arun', 'male', 10001),
+(102, 'karthick', 'male', 10003),
+(103, 'anu', 'female', 10005),
+(104, 'arunya', 'female', 10002);
 
+DESC Student;
+
+SELECT * FROM Student;
